@@ -1,6 +1,16 @@
+# Splitflap Wiki
+
+
+
 # Splitflap Kit v0.5/v1.0 Instructions #
 
 1. Print the parts
+2. Print the letter flaps
+3. Cutting the flaps
+4. Enclosure Assembly
+5. Sensor Assembly
+6. PCB Assembly
+
 
 In the box:
 
