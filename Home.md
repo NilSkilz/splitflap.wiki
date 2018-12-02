@@ -7,43 +7,14 @@
 1. Print the parts
 2. Print the letter flaps
 3. Cutting the flaps
-4. Enclosure Assembly
-5. Sensor Assembly
-6. PCB Assembly
+4. Sensor Assembly
+5. PCB Assembly
+6. Final Assembly and Calibration
 
-
-In the box:
-
-- 1 Electronics bag
-  - 1 Controller PCB
-  - 4 Sensor PCBs
-  - 4 Magnets
-  - components for controller and sensor boards
-- 4 laser-cut panels
-- 2 letter sticker packs
-- 4 motors
-- 4 sensor cables
-- ~165 flaps (160 are necessary)
-- ~46 M4 bolts (44 are necessary)
-- ~46 M4 nuts (44 are necessary)
-
-Not in the box:
-
-- Arduino Uno
-- 12V 2A Power Supply
-- Tools:
-  - Metric hex key
-  - Soldering supplies
-  - Calipers or metric ruler
-  - Hobby knife
-  - Plastic wrap and glass storage container (For applying letter stickers)
-  - [if hand-cutting flaps] Badge slot punch
-
-
-2. Sensor PCB Assembly
+### 4. Sensor PCB Assembly
 https://www.youtube.com/watch?v=vQMnWK6PwJ0&
 
-3. Driver PCB Assembly
+### 5. Driver PCB Assembly
 
 [Video coming soon!]
 
@@ -84,12 +55,8 @@ You should have the following parts left over:
 
 - 4x 4mm Neodymium magnets - these will be used in the mechanical assembly below
 - Jumper connector - this is an optional component for advanced users - it can be placed on JP1 to power the Arduino from the driver board’s motor power supply (rather than being powered from the computer it’s plugged into via USB).
-4. Mechanical Assembly
-https://www.youtube.com/watch?v=zHM8W6Rm2i4&
 
-5. Applying Letter Stickers
-https://www.youtube.com/watch?v=3lFECISLwyI&
 
-6. Final Assembly and Calibration
+## 6. Final Assembly and Calibration
 
 [Coming soon!]

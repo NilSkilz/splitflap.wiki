@@ -21,5 +21,5 @@ The costs go down with good bought in bulk. Also, the PCB is enough to control 4
 #### PCB ####
 
 * £25- /15 units - PCB for controller [on seeedstudio](http://www.seeedstudio.com/service/index.php?r=pcb) - including delivery
-* £10 - £20 - Electronics - See Digikey BOM
+* £10 - £20 - Electronics - See [Digikey BOM](https://github.com/NilSkilz/splitflap/blob/master/docs/BOM.csv)
 * £6.90 - 12v power supply [Digikey](https://www.digikey.com/product-detail/en/cui-inc/SWI5-12-N-P5/102-4122-ND/6579912)

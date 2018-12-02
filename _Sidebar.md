@@ -5,7 +5,7 @@
 
 **[Build Instructions]()**
  - [Enclosure](https://github.com/NilSkilz/splitflap/wiki/Enclosure)
- - [Flaps]()
+ - [Flaps](https://github.com/NilSkilz/splitflap/wiki/Flaps)
  - [Sensor Assembly]()
  - [Driver Assembly]()
  - [Putting it all together]()
