@@ -1,6 +1,6 @@
-Splitflap Kit v0.5/v1.0 Instructions
+# Splitflap Kit v0.5/v1.0 Instructions #
 
-1. Gather the parts
+1. Print the parts
 
 In the box:
 
@@ -27,7 +27,7 @@ Not in the box:
   - Calipers or metric ruler
   - Hobby knife
   - Plastic wrap and glass storage container (For applying letter stickers)
-  - [if hand-cutting flaps] Badge slot punch 
+  - [if hand-cutting flaps] Badge slot punch
 
 
 2. Sensor PCB Assembly
