@@ -1,5 +1,6 @@
 **[Home](https://github.com/NilSkilz/splitflap/wiki)**  
-**[About]()**  
+**[Driver Electronics](https://github.com/NilSkilz/splitflap/wiki/Driver-Electronics)**
+**[Software](https://github.com/NilSkilz/splitflap/wiki/Software)**  
 **[Cost Breakdown](https://github.com/NilSkilz/splitflap/wiki/Cost-Breakdown)**   
  - [Bill of Materials]()  
 
